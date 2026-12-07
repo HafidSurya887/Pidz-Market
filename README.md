@@ -76,3 +76,4 @@ Kalau ada yang `false`, ulangi langkah yang sesuai lalu Redeploy lagi.
 - `/akun/123` — detail akun + tombol **Beli lewat WhatsApp**
 - `/jual` — daftar/masuk penjual + dashboard
 - `/admin` — panel admin
+
